@@ -1,5 +1,14 @@
 # Student Performance Prediction Using Machine Learning
 
+## 🚀 Live Application
+
+**Try the Application:** [Student Performance Prediction](https://student-performance-prediction-qbit.streamlit.app/)
+
+## 💻 GitHub Repository
+
+**Source Code:** [Student-Performance-Prediction](https://github.com/nusratjahan-qbit/Student-Performance-Prediction)
+
+
 A regression project that estimates students' final mathematics grades using academic, demographic, family and social information. The project compares Linear Regression and Random Forest models and provides an interactive Streamlit application with two prediction scenarios.
 
 ## Project Overview
